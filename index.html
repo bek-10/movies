@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Movies</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🎬 Kinolar</h1>
+    <input id="search" type="search" placeholder="Kino qidirish..." />
+  </header>
+
+  <main>
+    <div class="movies">
+      <!-- 1 -->
+      <div class="movie" data-title="Inception" data-src="https://www.youtube.com/watch?v=YoHD9XEInc0">
+        <div class="thumb"><img alt="Inception" src="https://img.youtube.com/vi/YoHD9XEInc0/hqdefault.jpg"></div>
+        <h2>Inception</h2>
+      </div>
+
+      <!-- 2 -->
+      <div class="movie" data-title="Interstellar" data-src="https://www.youtube.com/watch?v=zSWdZVtXT7E">
+        <div class="thumb"><img alt="Interstellar" src="https://img.youtube.com/vi/zSWdZVtXT7E/hqdefault.jpg"></div>
+        <h2>Interstellar</h2>
+      </div>
+
+      <!-- 3 -->
+      <div class="movie" data-title="Tenet" data-src="https://www.youtube.com/watch?v=LdOM0x0XDMo">
+        <div class="thumb"><img alt="Tenet" src="https://img.youtube.com/vi/LdOM0x0XDMo/hqdefault.jpg"></div>
+        <h2>Tenet</h2>
+      </div>
+
+      <!-- 4 -->
+      <div class="movie" data-title="Jurassic World" data-src="https://www.youtube.com/watch?v=RFinNxS5KN4">
+        <div class="thumb"><img alt="Jurassic World" src="https://img.youtube.com/vi/RFinNxS5KN4/hqdefault.jpg"></div>
+        <h2>Jurassic World</h2>
+      </div>
+
+      <!-- 5 -->
+      <div class="movie" data-title="Godzilla vs Kong" data-src="https://www.youtube.com/watch?v=odM92ap8_c0">
+        <div class="thumb"><img alt="Godzilla vs Kong" src="https://img.youtube.com/vi/odM92ap8_c0/hqdefault.jpg"></div>
+        <h2>Godzilla vs Kong</h2>
+      </div>
+
+      <!-- 6 -->
+      <div class="movie" data-title="The Dark Knight" data-src="https://www.youtube.com/watch?v=EXeTwQWrcwY">
+        <div class="thumb"><img alt="The Dark Knight" src="https://img.youtube.com/vi/EXeTwQWrcwY/hqdefault.jpg"></div>
+        <h2>The Dark Knight</h2>
+      </div>
+
+      <!-- 7 -->
+      <div class="movie" data-title="The Matrix" data-src="https://www.youtube.com/watch?v=m8e-FF8MsqU">
+        <div class="thumb"><img alt="The Matrix" src="https://img.youtube.com/vi/m8e-FF8MsqU/hqdefault.jpg"></div>
+        <h2>The Matrix</h2>
+      </div>
+
+      <!-- 8 -->
+      <div class="movie" data-title="The Matrix Reloaded" data-src="https://www.youtube.com/watch?v=kYzz0FSgpSU">
+        <div class="thumb"><img alt="The Matrix Reloaded" src="https://img.youtube.com/vi/kYzz0FSgpSU/hqdefault.jpg"></div>
+        <h2>The Matrix Reloaded</h2>
+      </div>
+
+      <!-- 9 -->
+      <div class="movie" data-title="The Matrix Revolutions" data-src="https://www.youtube.com/watch?v=hMbexEPAOQI">
+        <div class="thumb"><img alt="The Matrix Revolutions" src="https://img.youtube.com/vi/hMbexEPAOQI/hqdefault.jpg"></div>
+        <h2>The Matrix Revolutions</h2>
+      </div>
+
+      <!-- 10 -->
+      <div class="movie" data-title="Avengers: Endgame" data-src="https://www.youtube.com/watch?v=TcMBFSGVi1c">
+        <div class="thumb"><img alt="Avengers: Endgame" src="https://img.youtube.com/vi/TcMBFSGVi1c/hqdefault.jpg"></div>
+        <h2>Avengers: Endgame</h2>
+      </div>
+
+      <!-- 11 -->
+      <div class="movie" data-title="Avengers: Infinity War" data-src="https://www.youtube.com/watch?v=6ZfuNTqbHE8">
+        <div class="thumb"><img alt="Avengers: Infinity War" src="https://img.youtube.com/vi/6ZfuNTqbHE8/hqdefault.jpg"></div>
+        <h2>Avengers: Infinity War</h2>
+      </div>
+
+      <!-- 12 -->
+      <div class="movie" data-title="Iron Man" data-src="https://www.youtube.com/watch?v=8ugaeA-nMTc">
+        <div class="thumb"><img alt="Iron Man" src="https://img.youtube.com/vi/8ugaeA-nMTc/hqdefault.jpg"></div>
+        <h2>Iron Man</h2>
+      </div>
+
+      <!-- 13 -->
+      <div class="movie" data-title="Iron Man 2" data-src="https://www.youtube.com/watch?v=wKtcmiifycU">
+        <div class="thumb"><img alt="Iron Man 2" src="https://img.youtube.com/vi/wKtcmiifycU/hqdefault.jpg"></div>
+        <h2>Iron Man 2</h2>
+      </div>
+
+      <!-- 14 -->
+      <div class="movie" data-title="Iron Man 3" data-src="https://www.youtube.com/watch?v=Ke1Y3P9D0Bc">
+        <div class="thumb"><img alt="Iron Man 3" src="https://img.youtube.com/vi/Ke1Y3P9D0Bc/hqdefault.jpg"></div>
+        <h2>Iron Man 3</h2>
+      </div>
+
+      <!-- 15 -->
+      <div class="movie" data-title="Captain America: Civil War" data-src="https://www.youtube.com/watch?v=dKrVegVI0Us">
+        <div class="thumb"><img alt="Civil War" src="https://img.youtube.com/vi/dKrVegVI0Us/hqdefault.jpg"></div>
+        <h2>Captain America: Civil War</h2>
+      </div>
+
+      <!-- 16 -->
+      <div class="movie" data-title="Captain America: The Winter Soldier" data-src="https://www.youtube.com/watch?v=7SlILk2WMTI">
+        <div class="thumb"><img alt="Winter Soldier" src="https://img.youtube.com/vi/7SlILk2WMTI/hqdefault.jpg"></div>
+        <h2>Captain America: The Winter Soldier</h2>
+      </div>
+
+      <!-- 17 -->
+      <div class="movie" data-title="Thor" data-src="https://www.youtube.com/watch?v=JOddp-nlNvQ">
+        <div class="thumb"><img alt="Thor" src="https://img.youtube.com/vi/JOddp-nlNvQ/hqdefault.jpg"></div>
+        <h2>Thor</h2>
+      </div>
+
+      <!-- 18 -->
+      <div class="movie" data-title="Thor: Ragnarok" data-src="https://www.youtube.com/watch?v=ue80QwXMRHg">
+        <div class="thumb"><img alt="Thor Ragnarok" src="https://img.youtube.com/vi/ue80QwXMRHg/hqdefault.jpg"></div>
+        <h2>Thor: Ragnarok</h2>
+      </div>
+
+      <!-- 19 -->
+      <div class="movie" data-title="Black Panther" data-src="https://www.youtube.com/watch?v=xjDjIWPwcPU">
+        <div class="thumb"><img alt="Black Panther" src="https://img.youtube.com/vi/xjDjIWPwcPU/hqdefault.jpg"></div>
+        <h2>Black Panther</h2>
+      </div>
+
+      <!-- 20 -->
+      <div class="movie" data-title="Doctor Strange" data-src="https://www.youtube.com/watch?v=Lt-U_t2pUHI">
+        <div class="thumb"><img alt="Doctor Strange" src="https://img.youtube.com/vi/Lt-U_t2pUHI/hqdefault.jpg"></div>
+        <h2>Doctor Strange</h2>
+      </div>
+
+      <!-- 21 -->
+      <div class="movie" data-title="Guardians of the Galaxy" data-src="https://www.youtube.com/watch?v=d96cjJhvlMA">
+        <div class="thumb"><img alt="Guardians" src="https://img.youtube.com/vi/d96cjJhvlMA/hqdefault.jpg"></div>
+        <h2>Guardians of the Galaxy</h2>
+      </div>
+
+      <!-- 22 -->
+      <div class="movie" data-title="Guardians of the Galaxy 2" data-src="https://www.youtube.com/watch?v=dW1BIid8Osg">
+        <div class="thumb"><img alt="Guardians 2" src="https://img.youtube.com/vi/dW1BIid8Osg/hqdefault.jpg"></div>
+        <h2>Guardians of the Galaxy 2</h2>
+      </div>
+
+      <!-- 23 -->
+      <div class="movie" data-title="Spider-Man: Homecoming" data-src="https://www.youtube.com/watch?v=n9DwoQ7HWvI">
+        <div class="thumb"><img alt="Spider-Man Homecoming" src="https://img.youtube.com/vi/n9DwoQ7HWvI/hqdefault.jpg"></div>
+        <h2>Spider-Man: Homecoming</h2>
+      </div>
+
+      <!-- 24 -->
+      <div class="movie" data-title="Spider-Man: No Way Home" data-src="https://www.youtube.com/watch?v=JfVOs4VSpmA">
+        <div class="thumb"><img alt="Spider-Man No Way Home" src="https://img.youtube.com/vi/JfVOs4VSpmA/hqdefault.jpg"></div>
+        <h2>Spider-Man: No Way Home</h2>
+      </div>
+
+      <!-- 25 -->
+      <div class="movie" data-title="The Batman" data-src="https://www.youtube.com/watch?v=mqqft2x_Aa4">
+        <div class="thumb"><img alt="The Batman" src="https://img.youtube.com/vi/mqqft2x_Aa4/hqdefault.jpg"></div>
+        <h2>The Batman</h2>
+      </div>
+
+      <!-- 26 -->
+      <div class="movie" data-title="Joker" data-src="https://www.youtube.com/watch?v=zAGVQLHvwOY">
+        <div class="thumb"><img alt="Joker" src="https://img.youtube.com/vi/zAGVQLHvwOY/hqdefault.jpg"></div>
+        <h2>Joker</h2>
+      </div>
+
+      <!-- 27 -->
+      <div class="movie" data-title="The Revenant" data-src="https://www.youtube.com/watch?v=LoebZZ8K5N0">
+        <div class="thumb"><img alt="The Revenant" src="https://img.youtube.com/vi/LoebZZ8K5N0/hqdefault.jpg"></div>
+        <h2>The Revenant</h2>
+      </div>
+
+      <!-- 28 -->
+      <div class="movie" data-title="Whiplash" data-src="https://www.youtube.com/watch?v=7d_jQycdQGo">
+        <div class="thumb"><img alt="Whiplash" src="https://img.youtube.com/vi/7d_jQycdQGo/hqdefault.jpg"></div>
+        <h2>Whiplash</h2>
+      </div>
+
+      <!-- 29 -->
+      <div class="movie" data-title="Mad Max: Fury Road" data-src="https://www.youtube.com/watch?v=hEJnMQG9ev8">
+        <div class="thumb"><img alt="Mad Max Fury Road" src="https://img.youtube.com/vi/hEJnMQG9ev8/hqdefault.jpg"></div>
+        <h2>Mad Max: Fury Road</h2>
+      </div>
+
+      <!-- 30 -->
+      <div class="movie" data-title="Avengers: Age of Ultron" data-src="https://www.youtube.com/watch?v=tmeOjFno6Do">
+        <div class="thumb"><img alt="Age of Ultron" src="https://img.youtube.com/vi/tmeOjFno6Do/hqdefault.jpg"></div>
+        <h2>Avengers: Age of Ultron</h2>
+      </div>
+
+      <!-- 31 -->
+      <div class="movie" data-title="Dunkirk" data-src="https://www.youtube.com/watch?v=F-eMt3SrfFU">
+        <div class="thumb"><img alt="Dunkirk" src="https://img.youtube.com/vi/F-eMt3SrfFU/hqdefault.jpg"></div>
+        <h2>Dunkirk</h2>
+      </div>
+
+      <!-- 32 -->
+      <div class="movie" data-title="World Cup 2018 Final" data-src="https://www.youtube.com/watch?v=rlhW0l-kPxo">
+        <div class="thumb"><img alt="World Cup 2018 Final" src="https://img.youtube.com/vi/rlhW0l-kPxo/hqdefault.jpg"></div>
+        <h2>World Cup 2018 Final</h2>
+      </div>
+
+      <!-- 33 -->
+      <div class="movie" data-title="Blade 2" data-src="https://www.youtube.com/watch?v=vAUB7dcUn8o">
+        <div class="thumb"><img alt="Blade 2" src="https://img.youtube.com/vi/vAUB7dcUn8o/hqdefault.jpg"></div>
+        <h2>Blade 2</h2>
+      </div>
+
+      <!-- 34 -->
+      <div class="movie" data-title="World Cup 2022 Final" data-src="https://www.youtube.com/watch?v=DDWYR9Oi_wI">
+        <div class="thumb"><img alt="World Cup 2022 Final" src="https://img.youtube.com/vi/DDWYR9Oi_wI/hqdefault.jpg"></div>
+        <h2>World Cup 2022 Final</h2>
+      </div>
+
+      <!-- 35 -->
+      <div class="movie" data-title="World Cup 2014 Final" data-src="https://www.youtube.com/watch?v=0cKEo5zBruo">
+        <div class="thumb"><img alt="World Cup 2014 Final" src="https://img.youtube.com/vi/0cKEo5zBruo/hqdefault.jpg"></div>
+        <h2>World Cup 2014 Final</h2>
+      </div>
+
+      <!-- 36 -->
+      <div class="movie" data-title="World Cup 2010 Final" data-src="http://youtube.com/watch?v=JSMu3CH0jx0">
+        <div class="thumb"><img alt="World Cup 2010 Final" src="https://img.youtube.com/vi/JSMu3CH0jx0/hqdefault.jpg"></div>
+        <h2>World Cup 2010 Final</h2>
+      </div>
+
+      <!-- 37 -->
+      <div class="movie" data-title="World Cup 2006 Final" data-src="https://www.youtube.com/watch?v=kTeqjFFwW1Q">
+        <div class="thumb"><img alt="World Cup 2006 Final" src="https://img.youtube.com/vi/kTeqjFFwW1Q/hqdefault.jpg"></div>
+        <h2>World Cup 2006 Final</h2>
+      </div>
+
+      <!-- 38 -->
+      <div class="movie" data-title="World Cup 2002 Final" data-src="https://www.youtube.com/watch?v=yPxmkYFcOtI">
+        <div class="thumb"><img alt="World Cup 2002 Final" src="https://img.youtube.com/vi/yPxmkYFcOtI/hqdefault.jpg"></div>
+        <h2>World Cup 2002 Final</h2>
+      </div>
+
+      <!-- 39 -->
+      <div class="movie" data-title="World Cup 1998 Final" data-src="https://www.youtube.com/watch?v=xXl5Q36e2IY">
+        <div class="thumb"><img alt="World Cup 1998 Final" src="https://img.youtube.com/vi/xXl5Q36e2IY/hqdefault.jpg"></div>
+        <h2>World Cup 1998 Final</h2>
+      </div>
+
+      <!-- 40 -->
+      <div class="movie" data-title="World Cup 1994 Final" data-src="https://www.youtube.com/watch?v=Q08YseOFaXg">
+        <div class="thumb"><img alt="World Cup 1994 Final" src="https://img.youtube.com/vi/Q08YseOFaXg/hqdefault.jpg"></div>
+        <h2>World Cup 1994 Final</h2>
+      </div>
+
+      <!-- 41 -->
+      <div class="movie" data-title="John Wick" data-src="https://www.youtube.com/watch?v=2AUmvWm5ZDQ">
+        <div class="thumb"><img alt="John Wick" src="https://img.youtube.com/vi/2AUmvWm5ZDQ/hqdefault.jpg"></div>
+        <h2>John Wick</h2>
+      </div>
+
+      <!-- 42 -->
+      <div class="movie" data-title="World Cup 1990 Final" data-src="https://www.youtube.com/watch?v=RG7SaUhHJ8E">
+        <div class="thumb"><img alt="World Cup 1990 Final" src="https://img.youtube.com/vi/RG7SaUhHJ8E/hqdefault.jpg"></div>
+        <h2>World Cup 1990 Final</h2>
+      </div>
+
+      <!-- 43 -->
+      <div class="movie" data-title="World Cup 1986 Final" data-src="https://www.youtube.com/watch?v=EP4DxS2wwIA">
+        <div class="thumb"><img alt="World Cup 1986 Final" src="https://img.youtube.com/vi/EP4DxS2wwIA/hqdefault.jpg"></div>
+        <h2>World Cup 1986 Final</h2>
+      </div>
+
+      <!-- 44 -->
+      <div class="movie" data-title="The Hobbit: An Unexpected Journey" data-src="https://www.youtube.com/watch?v=JTSoD4BBCJc">
+        <div class="thumb"><img alt="Hobbit 1" src="https://img.youtube.com/vi/JTSoD4BBCJc/hqdefault.jpg"></div>
+        <h2>The Hobbit: An Unexpected Journey</h2>
+      </div>
+
+      <!-- 45 -->
+      <div class="movie" data-title="The Hobbit: The Desolation of Smaug" data-src="https://www.youtube.com/watch?v=fnaojlfdUbs">
+        <div class="thumb"><img alt="Hobbit 2" src="https://img.youtube.com/vi/fnaojlfdUbs/hqdefault.jpg"></div>
+        <h2>The Hobbit: The Desolation of Smaug</h2>
+      </div>
+
+      <!-- 46 -->
+      <div class="movie" data-title="The Hobbit: The Battle of the Five Armies" data-src="https://www.youtube.com/watch?v=iVAgTiBrrDA">
+        <div class="thumb"><img alt="Hobbit 3" src="https://img.youtube.com/vi/iVAgTiBrrDA/hqdefault.jpg"></div>
+        <h2>The Hobbit: The Battle of the Five Armies</h2>
+      </div>
+
+      <!-- 47 -->
+      <div class="movie" data-title="Harry Potter and the Sorcerer's Stone" data-src="https://www.youtube.com/watch?v=VyHV0BRtdxo">
+        <div class="thumb"><img alt="HP1" src="https://img.youtube.com/vi/VyHV0BRtdxo/hqdefault.jpg"></div>
+        <h2>Harry Potter and the Sorcerer's Stone</h2>
+      </div>
+
+      <!-- 48 -->
+      <div class="movie" data-title="Harry Potter and the Chamber of Secrets" data-src="https://www.youtube.com/watch?v=1bq0qff4iF8">
+        <div class="thumb"><img alt="HP2" src="https://img.youtube.com/vi/1bq0qff4iF8/hqdefault.jpg"></div>
+        <h2>Harry Potter and the Chamber of Secrets</h2>
+      </div>
+
+      <!-- 49 -->
+      <div class="movie" data-title="Harry Potter and the Prisoner of Azkaban" data-src="https://www.youtube.com/watch?v=lAxgztbYDbs">
+        <div class="thumb"><img alt="HP3" src="https://img.youtube.com/vi/lAxgztbYDbs/hqdefault.jpg"></div>
+        <h2>Harry Potter and the Prisoner of Azkaban</h2>
+      </div>
+
+      <!-- 50 -->
+      <div class="movie" data-title="Harry Potter and the Goblet of Fire" data-src="https://www.youtube.com/watch?v=3EGojp4Hh6I">
+        <div class="thumb"><img alt="HP4" src="https://img.youtube.com/vi/3EGojp4Hh6I/hqdefault.jpg"></div>
+        <h2>Harry Potter and the Goblet of Fire</h2>
+      </div>
+
+      <!-- 51 -->
+      <div class="movie" data-title="Harry Potter and the Order of the Phoenix" data-src="https://www.youtube.com/watch?v=y6ZW7KXaXYk">
+        <div class="thumb"><img alt="HP5" src="https://img.youtube.com/vi/y6ZW7KXaXYk/hqdefault.jpg"></div>
+        <h2>Harry Potter and the Order of the Phoenix</h2>
+      </div>
+
+      <!-- 52 -->
+      <div class="movie" data-title="Harry Potter and the Half-Blood Prince" data-src="https://www.youtube.com/watch?v=sg81Lts5kYY">
+        <div class="thumb"><img alt="HP6" src="https://img.youtube.com/vi/sg81Lts5kYY/hqdefault.jpg"></div>
+        <h2>Harry Potter and the Half-Blood Prince</h2>
+      </div>
+
+      <!-- 53 -->
+      <div class="movie" data-title="Harry Potter and the Deathly Hallows: Part 1" data-src="https://www.youtube.com/watch?v=MxqsmsA8y5k">
+        <div class="thumb"><img alt="HP7-1" src="https://img.youtube.com/vi/MxqsmsA8y5k/hqdefault.jpg"></div>
+        <h2>Harry Potter and the Deathly Hallows: Part 1</h2>
+      </div>
+
+      <!-- 54 -->
+      <div class="movie" data-title="Harry Potter and the Deathly Hallows: Part 2" data-src="https://www.youtube.com/watch?v=5NYt1qirBWg">
+        <div class="thumb"><img alt="HP7-2" src="https://img.youtube.com/vi/5NYt1qirBWg/hqdefault.jpg"></div>
+        <h2>Harry Potter and the Deathly Hallows: Part 2</h2>
+      </div>
+
+      <!-- 55 -->
+      <div class="movie" data-title="Morbius" data-src="https://www.youtube.com/watch?v=oZ6iiRrz1SY">
+        <div class="thumb"><img alt="Morbius" src="https://img.youtube.com/vi/oZ6iiRrz1SY/hqdefault.jpg"></div>
+        <h2>Morbius</h2>
+      </div>
+
+      <!-- 56 -->
+      <div class="movie" data-title="The Batman (2022)" data-src="https://www.youtube.com/watch?v=mqqft2x_Aa4">
+        <div class="thumb"><img alt="The Batman" src="https://img.youtube.com/vi/mqqft2x_Aa4/hqdefault.jpg"></div>
+        <h2>The Batman (2022)</h2>
+      </div>
+
+      <!-- 57 -->
+      <div class="movie" data-title="The Dark Knight Rises" data-src="https://www.youtube.com/watch?v=g8evyE9TuYk">
+        <div class="thumb"><img alt="TDKR" src="https://img.youtube.com/vi/g8evyE9TuYk/hqdefault.jpg"></div>
+        <h2>The Dark Knight Rises</h2>
+      </div>
+
+      <!-- 58 -->
+      <div class="movie" data-title="Batman Begins" data-src="https://www.youtube.com/watch?v=neY2xVmOfUM">
+        <div class="thumb"><img alt="Batman Begins" src="https://img.youtube.com/vi/neY2xVmOfUM/hqdefault.jpg"></div>
+        <h2>Batman Begins</h2>
+      </div>
+
+      <!-- 59 -->
+      <div class="movie" data-title="Deadpool" data-src="https://www.youtube.com/watch?v=ONHBaC-pfsk">
+        <div class="thumb"><img alt="Deadpool" src="https://img.youtube.com/vi/ONHBaC-pfsk/hqdefault.jpg"></div>
+        <h2>Deadpool</h2>
+      </div>
+
+      <!-- 60 -->
+      <div class="movie" data-title="Deadpool 2" data-src="https://www.youtube.com/watch?v=D86RtevtfrA">
+        <div class="thumb"><img alt="Deadpool 2" src="https://img.youtube.com/vi/D86RtevtfrA/hqdefault.jpg"></div>
+        <h2>Deadpool 2</h2>
+      </div>
+
+      <!-- 61 -->
+      <div class="movie" data-title="Logan" data-src="https://www.youtube.com/watch?v=Div0iP65aZo">
+        <div class="thumb"><img alt="Logan" src="https://img.youtube.com/vi/Div0iP65aZo/hqdefault.jpg"></div>
+        <h2>Logan</h2>
+      </div>
+
+      <!-- 62 -->
+      <div class="movie" data-title="Worl Cup 1982 Final" data-src="https://www.youtube.com/watch?v=PzM_2VNJbCU">
+        <div class="thumb"><img alt="Worl Cup 1982 Final" src="https://img.youtube.com/vi/PzM_2VNJbCU/hqdefault.jpg"></div>
+        <h2>Worl Cup 1982 Final</h2>
+      </div>
+
+      <!-- 63 -->
+      <div class="movie" data-title="X-Men: Days of Future Past" data-src="https://www.youtube.com/watch?v=pK2zYHWDZKo">
+        <div class="thumb"><img alt="X-Men DoFP" src="https://img.youtube.com/vi/pK2zYHWDZKo/hqdefault.jpg"></div>
+        <h2>X-Men: Days of Future Past</h2>
+      </div>
+
+      <!-- 64 -->
+      <div class="movie" data-title="X-Men: Apocalypse" data-src="https://www.youtube.com/watch?v=Jer8XjMrUB4">
+        <div class="thumb"><img alt="X-Men Apocalypse" src="https://img.youtube.com/vi/Jer8XjMrUB4/hqdefault.jpg"></div>
+        <h2>X-Men: Apocalypse</h2>
+      </div>
+
+      <!-- 65 -->
+      <div class="movie" data-title="World Cup 1978 Final" data-src="https://www.youtube.com/watch?v=Y8lHUkJlWw4">
+        <div class="thumb"><img alt="World Cup 1978 Final" src="https://img.youtube.com/vi/Y8lHUkJlWw4/hqdefault.jpg"></div>
+        <h2>World Cup 1978 Final</h2>
+      </div>
+
+      <!-- 66 -->
+      <div class="movie" data-title="Guardians of the Galaxy 3" data-src="https://www.youtube.com/watch?v=u3V5KDHRQvk">
+        <div class="thumb"><img alt="Guardians 3" src="https://img.youtube.com/vi/u3V5KDHRQvk/hqdefault.jpg"></div>
+        <h2>Guardians of the Galaxy 3</h2>
+      </div>
+
+      <!-- 67 -->
+      <div class="movie" data-title="Captain Marvel" data-src="https://www.youtube.com/watch?v=Z1BCujX3pw8">
+        <div class="thumb"><img alt="Captain Marvel" src="https://img.youtube.com/vi/Z1BCujX3pw8/hqdefault.jpg"></div>
+        <h2>Captain Marvel</h2>
+      </div>
+
+      <!-- 68 -->
+      <div class="movie" data-title="Shang-Chi" data-src="https://www.youtube.com/watch?v=8YjFbMbfXaQ">
+        <div class="thumb"><img alt="Shang-Chi" src="https://img.youtube.com/vi/8YjFbMbfXaQ/hqdefault.jpg"></div>
+        <h2>Shang-Chi</h2>
+      </div>
+
+      <!-- 69 -->
+      <div class="movie" data-title="Eternals" data-src="https://www.youtube.com/watch?v=x_me3xsvDgk">
+        <div class="thumb"><img alt="Eternals" src="https://img.youtube.com/vi/x_me3xsvDgk/hqdefault.jpg"></div>
+        <h2>Eternals</h2>
+      </div>
+
+      <!-- 70 -->
+      <div class="movie" data-title="Black Widow" data-src="https://www.youtube.com/watch?v=ybji16u608U">
+        <div class="thumb"><img alt="Black Widow" src="https://img.youtube.com/vi/ybji16u608U/hqdefault.jpg"></div>
+        <h2>Black Widow</h2>
+      </div>
+
+      <!-- 71 -->
+      <div class="movie" data-title="World Cup 1974 Final" data-src="https://www.youtube.com/watch?v=SOtMd1_ksQU">
+        <div class="thumb"><img alt="World Cup 1974 Final" src="https://img.youtube.com/vi/SOtMd1_ksQU/hqdefault.jpg"></div>
+        <h2>World Cup 1974 Final</h2>
+      </div>
+
+      <!-- 72 -->
+      <div class="movie" data-title="World Cup 1970 Final" data-src="https://www.youtube.com/watch?v=fHkpL7J7ugM">
+        <div class="thumb"><img alt="World Cup 1970 Final" src="https://img.youtube.com/vi/fHkpL7J7ugM/hqdefault.jpg"></div>
+        <h2>World Cup 1970 Final</h2>
+      </div>
+
+      <!-- 73 -->
+      <div class="movie" data-title="World Cup 1966 Final" data-src="https://www.youtube.com/watch?v=tZHo-rw1fjg">
+        <div class="thumb"><img alt="World Cup 1966 Final" src="https://img.youtube.com/vi/tZHo-rw1fjg/hqdefault.jpg"></div>
+        <h2>World Cup 1966 Final</h2>
+      </div>
+
+      <!-- 74 -->
+      <div class="movie" data-title="World Cup 1962 Final" data-src="https://www.youtube.com/watch?v=4HHDpzIwnms">
+        <div class="thumb"><img alt="World Cup 1962 Final" src="https://img.youtube.com/vi/4HHDpzIwnms/hqdefault.jpg"></div>
+        <h2>World Cup 1962 Final</h2>
+      </div>
+
+      <!-- 75 -->
+      <div class="movie" data-title="World Cup 1958 Final" data-src="https://www.youtube.com/watch?v=9T0AAs3jZ2E">
+        <div class="thumb"><img alt="World Cup 1958 Final" src="https://img.youtube.com/vi/9T0AAs3jZ2E/hqdefault.jpg"></div>
+        <h2>World Cup 1958 Final</h2>
+      </div>
+
+      <!-- 76 -->
+      <div class="movie" data-title="World Cup 1954 Final" data-src="https://www.youtube.com/watch?v=5cVrWymwsRg">
+        <div class="thumb"><img alt="World Cup 1954 Final" src="https://img.youtube.com/vi/5cVrWymwsRg/hqdefault.jpg"></div>
+        <h2>World Cup 1954 Final</h2>
+      </div>
+
+      <!-- 77 -->
+      <div class="movie" data-title="World Cup 1950 Final" data-src="https://www.youtube.com/watch?v=SIu8Yi9gPB8">
+        <div class="thumb"><img alt="World Cup 1950 Final" src="https://img.youtube.com/vi/SIu8Yi9gPB8/hqdefault.jpg"></div>
+        <h2>World Cup 1950 Final</h2>
+      </div>
+
+      <!-- 78 -->
+      <div class="movie" data-title="World Cups" data-src="https://www.youtube.com/watch?v=5AzdjlCgBBM">
+        <div class="thumb"><img alt="World Cups" src="https://img.youtube.com/vi/5AzdjlCgBBM/hqdefault.jpg"></div>
+        <h2>World Cups</h2>
+      </div>
+
+      <!-- 79 -->
+      <div class="movie" data-title="World Cup 1938 Final" data-src="https://www.youtube.com/watch?v=X6X_EKkC7l4">
+        <div class="thumb"><img alt="World Cup 1938 Final" src="https://img.youtube.com/vi/X6X_EKkC7l4/hqdefault.jpg"></div>
+        <h2>World Cup 1938 Final</h2>
+      </div>
+
+      <!-- 80 -->
+      <div class="movie" data-title="World Cup 1934 Final" data-src="https://www.youtube.com/watch?v=Vl-9j_09yMM">
+        <div class="thumb"><img alt="World Cup 1934 Final" src="https://img.youtube.com/vi/Vl-9j_09yMM/hqdefault.jpg"></div>
+        <h2>World Cup 1934 Final</h2>
+      </div>
+
+      <!-- 81 -->
+      <div class="movie" data-title="World Cup 1930 Final" data-src="https://www.youtube.com/watch?v=4_YhNKpoZrM">
+        <div class="thumb"><img alt="World Cup 1930 Final" src="https://img.youtube.com/vi/4_YhNKpoZrM/hqdefault.jpg"></div>
+        <h2>World Cup 1930 Final</h2>
+      </div>
+
+      <!-- 82 -->
+      <div class="movie" data-title="Battleship" data-src="https://www.youtube.com/watch?v=cp3646Zf8rg">
+        <div class="thumb"><img alt="Battleship" src="https://img.youtube.com/vi/cp3646Zf8rg/hqdefault.jpg"></div>
+        <h2>Battleship</h2>
+      </div>
+
+      <!-- 83 -->
+      <div class="movie" data-title="The Amazing Spider-Man" data-src="https://www.youtube.com/watch?v=EDul4jJQA2I">
+        <div class="thumb"><img alt="Amazing Spider-Man" src="https://img.youtube.com/vi/EDul4jJQA2I/hqdefault.jpg"></div>
+        <h2>The Amazing Spider-Man</h2>
+      </div>
+
+      <!-- 84 -->
+      <div class="movie" data-title="The Amazing Spider-Man 2" data-src="https://www.youtube.com/watch?v=nbp3Ra3Yp74">
+        <div class="thumb"><img alt="Amazing Spider-Man 2" src="https://img.youtube.com/vi/nbp3Ra3Yp74/hqdefault.jpg"></div>
+        <h2>The Amazing Spider-Man 2</h2>
+      </div>
+
+      <!-- 85 -->
+      <div class="movie" data-title="Venom" data-src="https://www.youtube.com/watch?v=u9Mv98Gr5pY">
+        <div class="thumb"><img alt="Venom" src="https://img.youtube.com/vi/u9Mv98Gr5pY/hqdefault.jpg"></div>
+        <h2>Venom</h2>
+      </div>
+
+      <!-- 86 -->
+      <div class="movie" data-title="Venom: Let There Be Carnage" data-src="https://www.youtube.com/watch?v=-FmWuCgJmxo">
+        <div class="thumb"><img alt="Venom 2" src="https://img.youtube.com/vi/-FmWuCgJmxo/hqdefault.jpg"></div>
+        <h2>Venom: Let There Be Carnage</h2>
+      </div>
+
+      <!-- 87 -->
+      <div class="movie" data-title="Morbius" data-src="https://www.youtube.com/watch?v=oZ6iiRrz1SY">
+        <div class="thumb"><img alt="Morbius" src="https://img.youtube.com/vi/oZ6iiRrz1SY/hqdefault.jpg"></div>
+        <h2>Morbius</h2>
+      </div>
+
+      <!-- 88 -->
+      <div class="movie" data-title="Blade" data-src="https://www.youtube.com/watch?v=basLDO2bj2k">
+        <div class="thumb"><img alt="Blade" src="https://img.youtube.com/vi/basLDO2bj2k/hqdefault.jpg"></div>
+        <h2>Blade</h2>
+      </div>
+
+      <!-- 89 -->
+      <div class="movie" data-title="Blade: Trinity" data-src="https://www.youtube.com/watch?v=fPcNbsW69Eg">
+        <div class="thumb"><img alt="Blade: Trinity" src="https://img.youtube.com/vi/fPcNbsW69Eg/hqdefault.jpg"></div>
+        <h2>Blade: Trinity</h2>
+      </div>
+
+      <!-- 90 -->
+      <div class="movie" data-title="Kick-Ass" data-src="https://www.youtube.com/watch?v=Td921lYSBIA">
+        <div class="thumb"><img alt="Kick-Ass" src="https://img.youtube.com/vi/Td921lYSBIA/hqdefault.jpg"></div>
+        <h2>Kick-Ass</h2>
+      </div>
+
+      <!-- 91 -->
+      <div class="movie" data-title="Kingsman: The Secret Service" data-src="https://www.youtube.com/watch?v=kl8F-8tR8to">
+        <div class="thumb"><img alt="Kingsman" src="https://img.youtube.com/vi/kl8F-8tR8to/hqdefault.jpg"></div>
+        <h2>Kingsman: The Secret Service</h2>
+      </div>
+
+      <!-- 92 -->
+      <div class="movie" data-title="Kingsman: The Golden Circle" data-src="https://www.youtube.com/watch?v=6Nxc-3WpMbg">
+        <div class="thumb"><img alt="Kingsman 2" src="https://img.youtube.com/vi/6Nxc-3WpMbg/hqdefault.jpg"></div>
+        <h2>Kingsman: The Golden Circle</h2>
+      </div>
+
+      <!-- 93 -->
+      <div class="movie" data-title="Locked" data-src="https://www.youtube.com/watch?v=-H08ID5lzZk">
+        <div class="thumb"><img alt="Locked" src="https://img.youtube.com/vi/-H08ID5lzZk/hqdefault.jpg"></div>
+        <h2>Locked</h2>
+      </div>
+
+      <!-- 94 -->
+      <div class="movie" data-title="Invincible" data-src="https://www.youtube.com/watch?v=-bfAVpuko5o">
+        <div class="thumb"><img alt="Invincible" src="https://img.youtube.com/vi/-bfAVpuko5o/hqdefault.jpg"></div>
+        <h2>Invincible</h2>
+      </div>
+
+      <!-- 95 -->
+      <div class="movie" data-title="The Matrix Resurrections" data-src="https://www.youtube.com/watch?v=9ix7TUGVYIo">
+        <div class="thumb"><img alt="Matrix Resurrections" src="https://img.youtube.com/vi/9ix7TUGVYIo/hqdefault.jpg"></div>
+        <h2>The Matrix Resurrections</h2>
+      </div>
+
+      <!-- 96 -->
+      <div class="movie" data-title="Dune: Part Two" data-src="https://www.youtube.com/watch?v=Way9Dexny3w">
+        <div class="thumb"><img alt="Dune: Part Two" src="https://img.youtube.com/vi/Way9Dexny3w/hqdefault.jpg"></div>
+        <h2>Dune: Part Two</h2>
+      </div>
+
+      <!-- 97 -->
+      <div class="movie" data-title="Mission: Impossible – Dead Reckoning" data-src="https://www.youtube.com/watch?v=avz06PDqDbM">
+        <div class="thumb"><img alt="Mission: Impossible – Dead Reckoning" src="https://img.youtube.com/vi/avz06PDqDbM/hqdefault.jpg"></div>
+        <h2>Mission: Impossible – Dead Reckoning</h2>
+      </div>
+
+      <!-- 98 -->
+      <div class="movie" data-title="The Flash" data-src="https://www.youtube.com/watch?v=hebWYacbdvc">
+        <div class="thumb"><img alt="The Flash" src="https://img.youtube.com/vi/hebWYacbdvc/hqdefault.jpg"></div>
+        <h2>The Flash</h2>
+      </div>
+
+      <!-- 99 -->
+      <div class="movie" data-title="Transformers: Rise of the Beasts" data-src="https://www.youtube.com/watch?v=itnqEauWQZM">
+        <div class="thumb"><img alt="Transformers: Rise of the Beasts" src="https://img.youtube.com/vi/itnqEauWQZM/hqdefault.jpg"></div>
+        <h2>Transformers: Rise of the Beasts</h2>
+      </div>
+
+      <!-- 100 -->
+      <div class="movie" data-title="The Marvels" data-src="https://www.youtube.com/watch?v=wS_qbDztgVY">
+        <div class="thumb"><img alt="The Marvels" src="https://img.youtube.com/vi/wS_qbDztgVY/hqdefault.jpg"></div>
+        <h2>The Marvels</h2>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Modal -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-content" role="dialog" aria-modal="true">
+      <button class="modal-close" aria-label="Close">&times;</button>
+      <div id="playerContainer" class="player"></div>
+    </div>
+  </div>
+
+  <button id="scrollTopBtn" title="Tepaga chiqish">⮙</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
